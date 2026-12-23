@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="500" viewBox="0 0 1500 500" role="img" aria-label="Vedant Jadhav - MERN Stack Developer and AI Engineer">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#080D18"/>
+      <stop offset=".58" stop-color="#111827"/>
+      <stop offset="1" stop-color="#17143B"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop stop-color="#38BDF8"/>
+      <stop offset="1" stop-color="#A78BFA"/>
+    </linearGradient>
+    <radialGradient id="glow">
+      <stop stop-color="#6366F1" stop-opacity=".5"/>
+      <stop offset="1" stop-color="#6366F1" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1500" height="500" fill="url(#bg)"/>
+  <circle cx="1250" cy="250" r="320" fill="url(#glow)"/>
+  <g opacity=".13" fill="none" stroke="#CBD5E1">
+    <path d="M1080 50H1420M1080 100H1420M1080 150H1420M1080 200H1420M1080 250H1420M1080 300H1420M1080 350H1420M1080 400H1420M1080 450H1420"/>
+    <path d="M1080 50V450M1130 50V450M1180 50V450M1230 50V450M1280 50V450M1330 50V450M1380 50V450M1430 50V450"/>
+  </g>
+  <rect x="92" y="74" width="8" height="352" rx="4" fill="url(#accent)"/>
+  <text x="150" y="188" fill="#F8FAFC" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="88" font-weight="800">Vedant Jadhav</text>
+  <text x="154" y="264" fill="#CBD5E1" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="40" font-weight="500">MERN Stack Developer</text>
+  <rect x="154" y="305" width="650" height="58" rx="29" fill="#38BDF8" fill-opacity=".10" stroke="#38BDF8" stroke-opacity=".5"/>
+  <text x="479" y="342" fill="#7DD3FC" font-family="JetBrains Mono,Consolas,monospace" font-size="23" font-weight="700" text-anchor="middle">BUILDING AI-ENABLED SAAS PRODUCTS</text>
+  <g transform="translate(1250 250)">
+    <circle r="145" fill="#0F172A" stroke="url(#accent)" stroke-width="8"/>
+    <circle r="130" fill="none" stroke="#FFFFFF" stroke-width="2" opacity=".14">
+      <animate attributeName="r" values="130;138;130" dur="4s" repeatCount="indefinite"/>
+    </circle>
+    <path d="M-76 54V-24h152V54" fill="#1E293B"/>
+    <path d="M-50 54V-4h100V54" fill="#111827"/>
+    <path d="M-34 10l28-28 28 28-28 28zM34 10L6-18l-28 28 28 28z" fill="none" stroke="#38BDF8" stroke-width="10"/>
+    <circle cx="0" cy="-145" r="9" fill="#A78BFA">
+      <animateTransform attributeName="transform" type="rotate" from="0 0 0" to="360 0 0" dur="8s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+  <g fill="#38BDF8" opacity=".7">
+    <circle cx="855" cy="92" r="5"><animate attributeName="cy" values="92;76;92" dur="3s" repeatCount="indefinite"/></circle>
+    <circle cx="920" cy="398" r="4"><animate attributeName="cy" values="398;382;398" dur="2.5s" repeatCount="indefinite"/></circle>
+  </g>
+</svg>

@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="img" aria-label="Illustrated developer avatar">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#38BDF8"/>
+      <stop offset=".55" stop-color="#6366F1"/>
+      <stop offset="1" stop-color="#A855F7"/>
+    </linearGradient>
+    <linearGradient id="shirt" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#1E293B"/>
+      <stop offset="1" stop-color="#0F172A"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="256" fill="url(#bg)"/>
+  <circle cx="256" cy="256" r="218" fill="none" stroke="#FFFFFF" stroke-width="10" opacity=".28"/>
+  <path d="M92 512c14-101 73-154 164-154s150 53 164 154z" fill="url(#shirt)"/>
+  <path d="M210 337h92v75c-11 22-81 22-92 0z" fill="#E8B78B"/>
+  <ellipse cx="256" cy="234" rx="116" ry="116" fill="#F2C79F"/>
+  <path d="M140 222c-2-95 50-149 116-149 72 0 125 58 116 155-20-25-36-56-42-89-39 30-101 48-190 83z" fill="#172033"/>
+  <path d="M146 226c12-20 24-31 42-45-7 41-4 67 10 97-30-6-48-22-52-52zM366 226c-12-20-24-31-42-45 7 41 4 67-10 97 30-6 48-22 52-52z" fill="#172033"/>
+  <ellipse cx="211" cy="235" rx="9" ry="7" fill="#172033"/>
+  <ellipse cx="301" cy="235" rx="9" ry="7" fill="#172033"/>
+  <path d="M231 292c15 12 35 12 50 0" fill="none" stroke="#A85F58" stroke-width="8" stroke-linecap="round"/>
+  <path d="M256 244l-10 35h20" fill="none" stroke="#D29A72" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+  <g transform="translate(256 392)">
+    <rect x="-120" y="-38" width="240" height="112" rx="16" fill="#C7D2FE"/>
+    <rect x="-108" y="-27" width="216" height="80" rx="9" fill="#111827"/>
+    <path d="M-74 5l25-24 25 24-25 24zM74 5l-25-24-25 24 25 24z" fill="none" stroke="#38BDF8" stroke-width="9" stroke-linejoin="round"/>
+    <rect x="-45" y="74" width="90" height="10" rx="5" fill="#94A3B8"/>
+  </g>
+  <circle cx="105" cy="112" r="12" fill="#FFFFFF" opacity=".82">
+    <animate attributeName="cy" values="112;96;112" dur="3s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="410" cy="154" r="8" fill="#FFFFFF" opacity=".68">
+    <animate attributeName="cy" values="154;138;154" dur="2.4s" repeatCount="indefinite"/>
+  </circle>
+</svg>
